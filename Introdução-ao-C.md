@@ -4,7 +4,7 @@
 Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa.
 
 ## Primeiro programa em C++
-Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hi World".
+Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World".
 ```c
 // Programa para imprimir uma linha de texto simples
 #include <iostream> // Permite imprimir dados na tela
