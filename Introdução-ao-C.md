@@ -1,6 +1,3 @@
-
-# Introdução ao C++
-
 Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa.
 
 ## Primeiro programa em C++
