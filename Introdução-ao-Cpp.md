@@ -105,4 +105,27 @@ my name is Gisella.
 Hi everybody
 ```
 ## Programa Básico de Suma
+O programa a seguir recebe dois inteiros inseridos pelo usuário e retorna a soma de ambos. Começamos definindo dois inteiros iguais a 0. Quando o usuário digitar os inteiros, eles substituirão os valores iniciais. Ao final do código a soma será obtida e finalmente exibida na tela.
+```c
+// Programa que recebe dois numeros enteiros e retorna a soma
+// suma_inteiros.cpp
+#include <iostream>
+int main()
+{
+	int numero1 = 0; //primeiro enteiro definido como 0
+	int numero2 = 0; //segundo enteiro definido como 0
+	int suma = 0;//suma definida como 0
+	
+	std::cout << "insira o um numero inteiro";//usuário digita o número
+	std::cin >> numero1;//número inserido é definido na variável numero1
+	
+	std::cout << "insira o um numero inteiro";//usuário digita o número
+	std::cin >> numero2;//número inserido é definido na variável numero2
+	
+	suma = numero1 + numero2;//suma os números
+	
+	std::cout << "Total: " << suma << std::endl;//imprime a suma
+}
+```
+
 
