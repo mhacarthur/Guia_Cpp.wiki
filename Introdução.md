@@ -271,8 +271,11 @@ Os Códigos dos exercícios resolvidos se encontram no diretório `main/Introduc
 	 
  4. Resolver a seguente operação combinada, com três códigos diferentes:
 	 `30x + 5x - 8(x+3)/2 + (4x - (6y - 2x))`
+
 	 a. Para valores de `x=4` e `y=6`
+
 	 b. Para valores ingressados pelo usuário.
+
 	 c. Para os intervalos de `6 < x < 10` e `1 < y < 4` caso contrario terminar o código.
 	 
  5. Crie um programa para computar o promédio ponderado de 4 notas, onde as notas só podem ter valores entre 0 e 20, o programa não pode aceitar valores fora deste intervalo. Os pesos das matérias são: `M1=0.25`,  `M2=0.15`, `M3=0.35` e `M4=0.25`.
