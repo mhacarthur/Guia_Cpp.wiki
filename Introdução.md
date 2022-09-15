@@ -104,10 +104,10 @@ Hello World,
 my name is Gisella.
 Hi everybody
 ```
-## Programa Básico de Adição
+## Programa Básico
 O programa a seguir recebe dois inteiros inseridos pelo usuário e retorna a adição de ambos. Começamos definindo dois inteiros iguais a 0. Quando o usuário digitar os inteiros, eles substituirão os valores iniciais. Ao final do código a adição será obtida e finalmente exibida na tela.
 ```c
-// Programa que recebe dois numeros enteiros e retorna a soma
+// Programa que recebe dois números enteiros e retorna a soma
 // adicao_inteiros.cpp
 #include <iostream>
 int main()
