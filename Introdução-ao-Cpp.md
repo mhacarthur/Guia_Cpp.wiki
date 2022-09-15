@@ -1,6 +1,6 @@
 Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa.
 
-## Primeiro programa em C++
+## Primeiro Programa em C++
 Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World". O arquivo é nomeado como *hi_world.cpp*.
 ```c
 // Programa para imprimir uma linha de texto simples
@@ -42,7 +42,7 @@ Portanto a linha completa`cout << "Hello World!!" << endl;`  é conhecido como i
 #### O espaço `std`
 A instrução `std::` na esquerda do `cout` é requerido quando são usados nomes estriados de uma diretiva de pré-processamento, neste caso `#include <iostream>`. a notação `std::cout` indica que é usado o nome `cout` que pertence ao espaço `std`, o `cout` representa o string de saída (dados impressos na tela). Enquanto o `std::endl` finaliza a linha.
 
-## Modificando o programa C++
+## Modificando o Programa C++
 Agora serão apresentados diferentes exemplos de como modificar o programa original.
 #### Gerar uma linha de texto com varias instruções
 Para isto vai se imprimir a frase "Hello World, my name is Gisella. Hi everybody". Esta cadeia de caracteres será criada com duas instruções.
@@ -104,5 +104,5 @@ Hello World,
 my name is Gisella.
 Hi everybody
 ```
-## Programa básico de suma
+## Programa Básico de Suma
 
