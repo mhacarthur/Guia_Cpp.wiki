@@ -104,28 +104,51 @@ Hello World,
 my name is Gisella.
 Hi everybody
 ```
-## Programa Básico de Suma
-O programa a seguir recebe dois inteiros inseridos pelo usuário e retorna a soma de ambos. Começamos definindo dois inteiros iguais a 0. Quando o usuário digitar os inteiros, eles substituirão os valores iniciais. Ao final do código a soma será obtida e finalmente exibida na tela.
+## Programa Básico de Adição
+O programa a seguir recebe dois inteiros inseridos pelo usuário e retorna a adição de ambos. Começamos definindo dois inteiros iguais a 0. Quando o usuário digitar os inteiros, eles substituirão os valores iniciais. Ao final do código a adição será obtida e finalmente exibida na tela.
 ```c
 // Programa que recebe dois numeros enteiros e retorna a soma
-// suma_inteiros.cpp
+// adicao_inteiros.cpp
 #include <iostream>
 int main()
 {
 	int numero1 = 0; //primeiro enteiro definido como 0
 	int numero2 = 0; //segundo enteiro definido como 0
-	int suma = 0;//suma definida como 0
+	int adicao = 0;//suma definida como 0
 	
-	std::cout << "insira o um numero inteiro";//usuário digita o número
+	std::cout << "Insira o numero inteiro: ";//usuário digita o número
 	std::cin >> numero1;//número inserido é definido na variável numero1
 	
-	std::cout << "insira o um numero inteiro";//usuário digita o número
+	std::cout << "Insira o numero inteiro: ";//usuário digita o número
 	std::cin >> numero2;//número inserido é definido na variável numero2
 	
-	suma = numero1 + numero2;//suma os números
+	adicao = numero1 + numero2;//adicao dos números
 	
-	std::cout << "Total: " << suma << std::endl;//imprime a suma
+	std::cout << "Adicao: " << adicao << std::endl;//imprime a suma
 }
 ```
+Uma vez que o código é compilado e executado, o seguinte resultado é obtido:
+```console
+Insira o numero inteiro: 5
+Insira o numero inteiro: 6
+Adicao: 11
+```
+#### Aritmética em C++
+Os operadores aritméticos **C++** são apresentados na tabela abaixo. Ao diferença da álgebra, para multiplicação utiliza-se o asterisco, enquanto para obter o resto de uma divisão utiliza-se o símbolo de porcentagem.
+
+|Nome da Operação|Operador Aritmético|  Expressão Algébrica|
+|----------|:-------------:|------:|
+|Adição| + | a + b |
+|Resta|-|a-b|
+|Multiplicação|*|a*b|
+|Divisão|/|a/b|
+|Módulo ou resíduo|%|a%b|
+
+#### Hierarquia das Operações
+C++ aplica as operações combinadas seguindo a sequência hierárquica seguindo as regras de precedência dos operadores. Estas regras pode-se resumir como:
+ 1. Os operadores contidos no par de *parênteses* são avaliados primeiro. Isso significa que os parênteses têm a hierarquia mais alta. No caso de parênteses dentro de outros, os mais internos são avaliados primeiro.
+ 2. Os operadores de multiplicação, divisão e módulo são aplicados a seguir. Esses operadores são computados da esquerda para a direita e possuem o mesmo nível de hierarquia.
+ 3. E por último a adição e subtração. Se várias dessas operações estiverem presentes, o cálculo começa da esquerda para a direita. Apresentando ambos o mesmo valor hierárquico.
+#### Operadores de comparação e condicionais
 
 
