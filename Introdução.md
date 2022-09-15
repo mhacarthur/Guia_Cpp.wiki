@@ -1,4 +1,4 @@
-Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa. Todos os exemplos apresentados nesta secção se encontram conteudos na pasta `cpp/Introducao`.
+Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa. Todos os exemplos apresentados nesta secção se encontram conteudos na pasta `main/Introducao/examples`.
 
 ## Primeiro Programa em C++
 Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World". O arquivo é nomeado como *hi_world.cpp*.
