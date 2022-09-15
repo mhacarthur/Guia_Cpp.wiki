@@ -18,6 +18,25 @@ uma vez que o script é compilado e executado gera a seguente saída:
 Hello World!!
 ```
 Para um melhor entendimento do código anterior serão  descritas as linhas mais relevantes.
+
+**Observação**
+Se deseja compilar o programa manualmente em uma terminal, pode usar o compilador **g++**,como a continuação:
+```console
+g++ hi_world.cpp
+```
+E para executar o arquivo **a.out** na terminal de linux:
+```console
+./a.out
+```
+Ou para windows, executando directamente o arquivo gerado **a.exe** ou no cmd:
+```console
+a.exe
+```
+Caso deseje modificar o arquivo seja criado com um nome especifico pode usar:
+```console
+g++ hi_world.cpp -o hi_world
+```
+
 #### Diretivas de pré-processamento
 As diretivas de pré-processamento são tarefas que se realizam antes que o programa seja compilado, por isso deve o seu nome. No código anterior foi indicada a linha:
 ```c
