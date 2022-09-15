@@ -1,1 +1,1 @@
-Welcome to the Guia C++ wiki!
+Guia Básica de C++
