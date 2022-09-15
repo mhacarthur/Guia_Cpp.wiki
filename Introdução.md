@@ -1,4 +1,4 @@
-Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa. Todos os exemplos apresentados nesta secção se encontram conteudos na pasta `main/Introducao/examples`.
+Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa. Todos os exemplos apresentados nesta secção se encontram conteúdos na pasta `main/Introducao/examples`.
 
 ## Primeiro Programa em C++
 Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World". O arquivo é nomeado como *hi_world.cpp*.
@@ -13,7 +13,7 @@ int main()// A função main indica o início do programa
 	return 0;
 } // final da função main
 ```
-uma vez que o script é compilado e executado gera a seguente saída:
+uma vez que o programa é compilado e executado gera a seguente saída:
 ```console
 Hello World!!
 ```
@@ -24,11 +24,11 @@ Se deseja compilar o programa manualmente em uma terminal, pode usar o compilado
 ```console
 g++ hi_world.cpp
 ```
-E para executar o arquivo **a.out** na terminal de linux:
+E para executar o arquivo **a.out** na terminal de Linux:
 ```console
 ./a.out
 ```
-Ou para windows, executando directamente o arquivo gerado **a.exe** ou no cmd:
+Ou para Windows, executando diretamente o arquivo gerado **a.exe** ou no cmd:
 ```console
 a.exe
 ```
@@ -67,7 +67,7 @@ Agora serão apresentados diferentes exemplos de como modificar o programa origi
 Para isto vai se imprimir a frase "Hello World, my name is Gisella. Hi everybody". Esta cadeia de caracteres será criada com duas instruções.
 ```c
 // Programa para imprimir uma linha de texto simples
-// hi_world_name.cpp
+// hi_world_name_v1.cpp
 #include <iostream> // Permite imprimir dados na tela
 
 int main()// A função main indica o início do programa
@@ -86,7 +86,7 @@ Hello World, my name is Gisella. Hi everybody
 No caso de serem desejadas linhas diferentes para cada cadeia de caracteres, as seguintes instruções podem ser usadas:
 ```c
 // Programa para imprimir uma linha de texto simples
-// hi_world_name2.cpp
+// hi_world_name_v2.cpp
 #include <iostream> // Permite imprimir dados na tela
 
 int main()// A função main indica o início do programa
@@ -108,7 +108,7 @@ Hi everybody
 Como pode ser visto no exemplo anterior, para cada linha de texto foi utilizada uma instrução. No entanto, se muitas linhas forem desejadas, esse formato se tornará tedioso. Para isso você pode usar caracteres de nova linha.
 ```c
 // Programa para imprimir uma linha de texto simples
-// hi_world_name3.cpp
+// hi_world_name_v3.cpp
 #include <iostream> // Permite imprimir dados na tela
 
 int main()// A função main indica o início do programa
@@ -158,10 +158,10 @@ Os operadores aritméticos **C++** são apresentados na tabela abaixo. Ao difere
 |Nome da Operação|Operador Aritmético|  Expressão Algébrica|
 |:----------:|:-------------:|:------:|
 |Adição| + | a + b |
-|Resta|-|a-b|
-|Multiplicação|*|a*b|
-|Divisão|/|a/b|
-|Módulo ou resíduo|%|a%b|
+|Resta|-|a - b|
+|Multiplicação|*|a * b|
+|Divisão|/|a / b|
+|Módulo ou resíduo|%|a % b|
 
 #### Hierarquia das Operações
 C++ aplica as operações combinadas seguindo a sequência hierárquica seguindo as regras de precedência dos operadores. Estas regras pode-se resumir como:
@@ -182,7 +182,7 @@ A condição `if` permite que um programa execute uma determinada ação com bas
 O exemplo abaixo usa quatro condições `if` para comparar dois números inseridos pelo usuário e, assim, verificar qual condição foi atendida.
 ```c
 // Comparação de dois numero inseridos pelo usuário
-// condicoes_if.cpp
+// condicoes_if_v1.cpp
 #include <iostream>
 
 using std::cout; //Para usar diretamente cout
@@ -213,6 +213,64 @@ Digite dois numeros inteiros: 50 63
 50 != 63
 50 < 63
 ```
-## Exercícios Resolvidos 
+No entanto, no código anterior os dois inteiros são inseridos na mesma linha, uma modificação simples pode ser feita para definir uma entrada para cada inteiro. Além de mostrar em texto a comparação entre os dois números, mas principalmente usando só uma função `if`:
 
-## Exercícios
+```c
+// Comparação de dois numero inseridos pelo usuário
+// condicoes_if_v2.cpp
+#include  <iostream>
+
+using std::cout;
+using std::cin;
+using std::endl;
+
+int  main(){
+	int numero1 =  0;
+	int numero2 =  0;
+	
+	cout <<  "Digite o primeiro numero: ";
+	cin >> numero1;
+
+	cout <<  "Digite o segundo numero: ";
+	cin >> numero2;
+
+	if (numero1 > numero2){
+		cout <<  "O primeiro numero é maior que o segundo"  <<  endl;
+	}
+	else  if (numero1 < numero2){
+		cout <<  "O segundo numero é maior que o primeiro"  <<  endl;
+	}
+	else{
+		cout <<  "Os numeros são iguais"  <<  endl;
+	}
+}
+```
+gerando a seguente saída:
+```console
+Digite o primeiro numero: 8
+Digite o segundo numero: 6
+O primeiro numero é maior que o segundo
+```
+
+## Exercícios Resolvidos (ER)
+Os Códigos dos exercícios resolvidos se encontram no diretório `main/Introducao/exercies`, estes são nomeados com as siglas ER mais o número do exercício.
+
+ 1. Criar um programa que peça um número e imprima o número ingressado. 
+
+ 2. Ingresse um numero inteiro e determine se e par o impar.
+ 
+ 3. Criar um código com as seguentes indicações:
+	 a. Imprimir na tela que o código computa o produto de três inteiros
+	 b. Declarar as variáveis `x`, `y` e `z` com o tipo `int`.
+	 c. O usuário deve inserir os valores para `x`, `y` e `z`.
+	 d. Computar o produto das três variáveis e imprimir o resultado com `O resultado foi: `.
+	 
+ 4. Resolver a seguente operação combinada, com três códigos diferentes:
+	 `30x + 5x - 8(x+3)/2 + (4x - (6y - 2x))`
+	 a. Para valores de `x=4` e `y=6`
+	 b. Para valores ingressados pelo usuário.
+	 c. Para os intervalos de `6 < x < 10` e `1 < y < 4` caso contrario terminar o código.
+	 
+ 5. Crie um programa para computar o promédio ponderado de 4 notas, onde as notas só podem ter valores entre 0 e 20, o programa não pode aceitar valores fora deste intervalo. Os pesos das matérias são: `M1=0.25`,  `M2=0.15`, `M3=0.35` e `M4=0.25`.
+
+
