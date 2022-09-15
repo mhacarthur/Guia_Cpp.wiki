@@ -107,7 +107,7 @@ Hi everybody
 ## Programa Básico
 O programa a seguir recebe dois inteiros inseridos pelo usuário e retorna a adição de ambos. Começamos definindo dois inteiros iguais a 0. Quando o usuário digitar os inteiros, eles substituirão os valores iniciais. Ao final do código a adição será obtida e finalmente exibida na tela.
 ```c
-// Programa que recebe dois números enteiros e retorna a soma
+// Programa que recebe dois numeros enteiros e retorna a soma
 // adicao_inteiros.cpp
 #include <iostream>
 int main()
@@ -159,6 +159,7 @@ A condição `if` permite que um programa execute uma determinada ação com bas
 |≤|<=|a <= b|a é menor ou igual que b
 |=|==|a == b|a é igual a b
 |≠|!=|a != b|a é diferente de b
+
 O exemplo abaixo usa quatro condições `if` para comparar dois números inseridos pelo usuário e, assim, verificar qual condição foi atendida.
 ```c
 // Comparação de dois numero inseridos pelo usuário
