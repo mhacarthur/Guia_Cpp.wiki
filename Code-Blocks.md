@@ -16,8 +16,10 @@ O arquivo padrão para windows é CodeBlocks-20.03-setup.exe, o qual inclui o **
 
 ![figura01](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig01.png?raw=true)
 A continuação pode-se escolher a quantidade de *plugins* a instalar, desde o *Full* (todos os *plugins*), *Standard* (só os *plugins* e ferramentas principais), Minimal (só os *plugins* importantes), Editor (só o editor) e *Custom* (a escolha do usuário). Definido o tipo de instalação deve-se indicar o endereço de instalação e continuar com a instalação.
+
 ![figura02](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig02.png?raw=true)
 Quando o processo de instalação terminar, o **Code::Blocks** se encontra pronto para o uso. Lembrado que a pasta de destino foi `C:\Program Files\CodeBlocks`
+
 ![figura03](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig03.png?raw=true)
 ### Linux
 Os arquivos de instalação para as diferentes distribuições de Linux se encontram comprimidas nos formatos `tar`, `tar.xz` or `tar.bz2`. Uma vez descomprimidos, se encontram todos os pacotes necessários para a instalação em arquivos `.rpm` ou `.deb` (para distribuições baseadas em Debian). Ou também pode-se instalar por linha de comandos.
@@ -39,17 +41,26 @@ Por último na aba **Toolchain executables** selecionar o compilador **gcc** ou 
 ![figura05](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig05.png?raw=true)
 ## Compilando o Teste
 O **Code::Blocks** permite criar, editar e compilar códigos em **C++**. Uma vez iniciado o **Code::Blocks**, pulse o ícone `New  ->  Empty file`, com o qual pode-se criar um novo arquivo para código de **C++**.
+
 ![figura06](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig06.png?raw=true)
 Criado o novo arquivo a primeira ação recomendável é guardá-lo, para isso deve-se pulsar na barra de opções o seguente `File  ->  Save File` para finalmente decidir o nome do arquivo e o endereço. No momento de guardar o arquivo, pode-se escolher o tipo de linguagem a utilizar (extensão do arquivo), por defeito o formato do aquivo é `.cpp` (**C++**). Com a extensão `.cpp`, o código torna-se colorido para assim facilitar a edição e legibilidade como a indicação do compilador. Se não se especifica diretamente a extensão **C++**, se atribui de forma automática a extensão **C**.
+
 ![figura07](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig07.png?raw=true)
 Como teste foi criado um código simples chamado `hi_world.cpp`, toda modificação não guardada sobre o código é indicada com um asterisco (`*`) como se mostra na figura, para guardar as alterações pode-se usar o `ícone save`  que se encontra na barra de ferramentas ou também a combinação de teclas (`ctrl + s`). Uma vez que foram guardadas as alterações o símbolo * desaparece.
-![figura08](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig08.png?raw=true)Uma vez que o código se encontra pronto pode-se compilar e executar para obter a saída. Na barra de ferramentas existem três botões criados para esta tarefa que são: `Build`, `Run` e `Build and Run`. O `Build` (`Ctrl+F9`) cria o executável pronto para usar, o `Run` (`Ctrl+F10`) executa tal arquivo e `Build and Run` (`F9`) faz as duas ordens em conjunto (Primeiro Compila e logo executa).
 
-![figura09](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig09.png?raw=true)Quando o código é compilado (`Build`), será criado um arquivo executável sem extensão (ou extensão `.out`) no **Linux** e um arquivo `.exe` no **Windows**. Enquanto a ordem `Run` abrirá uma console onde será executado o arquivo compilado. 
+![figura08](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig08.png?raw=true)
+Uma vez que o código se encontra pronto pode-se compilar e executar para obter a saída. Na barra de ferramentas existem três botões criados para esta tarefa que são: `Build`, `Run` e `Build and Run`. O `Build` (`Ctrl+F9`) cria o executável pronto para usar, o `Run` (`Ctrl+F10`) executa tal arquivo e `Build and Run` (`F9`) faz as duas ordens em conjunto (Primeiro Compila e logo executa).
+
+![figura09](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig09.png?raw=true)
+Quando o código é compilado (`Build`), será criado um arquivo executável sem extensão (ou extensão `.out`) no **Linux** e um arquivo `.exe` no **Windows**. Enquanto a ordem `Run` abrirá uma console onde será executado o arquivo compilado. 
 
 Para o caso do teste em **Linux** foram criados os arquivos `hi_world` e `hi_world.out`. Onde pode-se executar o arquivo `hi_world` desde uma consola com a ordem `./hi_world.out`. Similar é o caso de **Windows** onde para executar o arquivo compilado `.exe` desde uma consola somente precisa colocar o nome de arquivo `hi_world` o simplesmente executando ele diretamente.
 
 ## Criação de Projetos
 Será criado um projeto para os exemplos posteriores que serão usados no curso de introdução na programação de objetos em **C++**. Para criar o projeto selecione na barra de ferramentas `File -> New -> Project`. A continuação abrirá uma janela com `templates` para diferentes projetos. Das opções mostradas na janela, onde `Empty Project` será a utilizada. Seguido se abrirá outra janela para confirmação da criação do projeto, pode-se marcar a caixa para não mostrar esta janela na próxima criação de projeto.
-![figura10](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig10.png?raw=true)O próximo passo é escolher a linguagem de programação, o qual será **C++**.  Logo é necessário nomear o projeto e definir o endereço onde será armazenado. Neste caso o nome do projeto é `POO_cpp`. Finalmente é decidido o compilador a usar, e como foi mencionado o compilador é o `GNU GCC Compiler`, com isso o projeto será criado.
-![figura11](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig11.png?raw=true)O manual oficial de Code::Blocks (em inglês) pode-se encontrar no seguente link: [https://www.codeblocks.org/docs/manual_codeblocks_en.pdf](https://www.codeblocks.org/docs/manual_codeblocks_en.pdf).
+
+![figura10](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig10.png?raw=true)
+O próximo passo é escolher a linguagem de programação, o qual será **C++**.  Logo é necessário nomear o projeto e definir o endereço onde será armazenado. Neste caso o nome do projeto é `POO_cpp`. Finalmente é decidido o compilador a usar, e como foi mencionado o compilador é o `GNU GCC Compiler`, com isso o projeto será criado.
+
+![figura11](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig11.png?raw=true)
+O manual oficial de Code::Blocks (em inglês) pode-se encontrar no seguente link: [https://www.codeblocks.org/docs/manual_codeblocks_en.pdf](https://www.codeblocks.org/docs/manual_codeblocks_en.pdf).
