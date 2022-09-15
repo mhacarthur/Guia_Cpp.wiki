@@ -31,10 +31,11 @@ sudo apt install codeblocks-contrib
 A primeira linha é para agregar o nov repositório, a segunda atualiza os pacotes, enquanto a terceira descarrega e instala o **Code::Blocks** e finalmente a quarta linha instala plugins adicionais.
 
 ## Configurando o Compilador
-Como foi indicado o **Code::Blocks** apresenta uma grande versatilidade para usar diferentes linguagens de programação, por isto que antes de iniciar com a criação dos programas (scripts) deve-se escolher que compilador será usado para o caso de **C++**.  
-Na barra de ferramentas pulse o botão `Settings -> Compiler` para assim selecionar o compilador. Para este caso o compilador selecionado é **GNU GCC Compiler**.
+Como foi indicado o **Code::Blocks** apresenta uma grande versatilidade para usar diferentes linguagens de programação, por isto que antes de iniciar com a criação dos programas (scripts) deve-se escolher que compilador será usado para o caso de **C++**.  Na barra de ferramentas pulse o botão `Settings -> Compiler` para assim selecionar o compilador. Para este caso o compilador selecionado é **GNU GCC Compiler**.
+
 ![figura04](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig04.png?raw=true)
 Por último na aba **Toolchain executables** selecionar o compilador **gcc** ou **g++** para cada uma das opções de compilador.
+
 ![figura05](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig05.png?raw=true)
 ## Compilando o Teste
 O **Code::Blocks** permite criar, editar e compilar códigos em **C++**. Uma vez iniciado o **Code::Blocks**, pulse o ícone `New  ->  Empty file`, com o qual pode-se criar um novo arquivo para código de **C++**.
