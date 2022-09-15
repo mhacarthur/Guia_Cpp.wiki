@@ -137,7 +137,7 @@ Adicao: 11
 Os operadores aritméticos **C++** são apresentados na tabela abaixo. Ao diferença da álgebra, para multiplicação utiliza-se o asterisco, enquanto para obter o resto de uma divisão utiliza-se o símbolo de porcentagem.
 
 |Nome da Operação|Operador Aritmético|  Expressão Algébrica|
-|----------|:-------------:|------:|
+|:----------:|:-------------:|:------:|
 |Adição| + | a + b |
 |Resta|-|a-b|
 |Multiplicação|*|a*b|
@@ -150,5 +150,46 @@ C++ aplica as operações combinadas seguindo a sequência hierárquica seguindo
  2. Os operadores de multiplicação, divisão e módulo são aplicados a seguir. Esses operadores são computados da esquerda para a direita e possuem o mesmo nível de hierarquia.
  3. E por último a adição e subtração. Se várias dessas operações estiverem presentes, o cálculo começa da esquerda para a direita. Apresentando ambos o mesmo valor hierárquico.
 #### Operadores de comparação e condicionais
+A condição `if` permite que um programa execute uma determinada ação com base na verdade ou falsidade de uma determinada condição. Se a condição for verdadeira, uma instrução encontrada no corpo de `if` é executada, se for falsa, a instrução não é executada. As condições de A são normalmente usadas com Operadores relacionais, conforme mostrado na tabela.
+|Operadores relacionais|  C++|Exemplo|Significado|
+|:----------:|:-------------:|:------:|:------:|
+|>|> |a > b |a é maior que b
+|<|< |a < b |a é menor que b
+|≥|>=|a >= b|a é maior ou igual que b
+|≤|<=|a <= b|a é menor ou igual que b
+|=|==|a == b|a é igual a b
+|≠|!=|a != b|a é diferente de b
+O exemplo abaixo usa quatro condições `if` para comparar dois números inseridos pelo usuário e, assim, verificar qual condição foi atendida.
+```c
+// Comparação de dois numero inseridos pelo usuário
+// condicoes_if.cpp
+#include <iostream>
 
+using std::cout; //Para usar diretamente cout
+using std::cin; //Para usar diretamente cin
+using std::endl; //Para usar diretamente endl
 
+int main()
+{
+	int numero1 = 0; //É definido o primeiro número
+	int numero2 = 0; //É definido o segundo número
+	
+	cout << "Digite dois numeros inteiros: ";//Ingresar numeros 
+	cin >> numero1 >> numero2; //Atualizar os valores dos numeros
+	
+	if ( numero1 == numero2 )//Numeros iguais
+		cout << numero1 << " == " << numero2 << endl;
+	if ( numero1 != numero2 )//Numeros diferentes
+		cout << numero1 << " != " << numero2 << endl;
+	if ( numero1 < numero2 )//Numero 1 menor que Numero 2
+		cout << numero1 << " < " << numero2 << endl;
+	if ( numero1 > numero2 )//Numero 1 maior que Numero 2
+		cout << numero1 << " > " << numero2 << endl;
+}
+```
+Para os dois números inseridos, eles passam por cada uma das condições, sendo que podem apresentar mais de uma delas:
+```console
+Digite dois numeros inteiros: 50 63
+50 != 63
+50 < 63
+```
