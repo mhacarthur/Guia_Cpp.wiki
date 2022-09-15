@@ -4,9 +4,10 @@
 Nesta guia se apresenta uma rápida introdução na programação em **C++**. Se apresentaram diferentes exemplos introdutórios para compreender o desenho básico de um programa.
 
 ## Primeiro programa em C++
-Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World".
+Como ponto de início se apresenta um programa que simplesmente imprime uma mensagem no terminal, para este exemplo "Hello World". O arquivo é nomeado como *hi_world.cpp*.
 ```c
 // Programa para imprimir uma linha de texto simples
+// hi_world.cpp
 #include <iostream> // Permite imprimir dados na tela
 
 int main()// A função main indica o início do programa
@@ -44,5 +45,67 @@ Portanto a linha completa`cout << "Hello World!!" << endl;`  é conhecido como i
 #### O espaço `std`
 A instrução `std::` na esquerda do `cout` é requerido quando são usados nomes estriados de uma diretiva de pré-processamento, neste caso `#include <iostream>`. a notação `std::cout` indica que é usado o nome `cout` que pertence ao espaço `std`, o `cout` representa o string de saída (dados impressos na tela). Enquanto o `std::endl` finaliza a linha.
 
+## Modificando o programa C++
+Agora serão apresentados diferentes exemplos de como modificar o programa original.
+#### Gerar uma linha de texto com varias instruções
+Para isto vai se imprimir a frase "Hello World, my name is Gisella. Hi everybody". Esta cadeia de caracteres será criada com duas instruções.
+```c
+// Programa para imprimir uma linha de texto simples
+// hi_world_name.cpp
+#include <iostream> // Permite imprimir dados na tela
 
+int main()// A função main indica o início do programa
+{
+	std::cout << "Hello World, ";
+	std::cout << "my name is Gisella. ";
+	std::cout << "Hi everybody";
+	return 0;
+} // final da função main
+```
+No programa anterior, como na linha `std::cout << "Hello World!!";` não se indicou o final da linha, no momento de continuar com a seguente instrução `std::cout << "my name is Gisella";` e logo com  `std::cout << "Hi everybody";`, o **C++** imprimiu todas as cadeias de caracteres na mesma linha, sendo:
+```console
+Hello World, my name is Gisella. Hi everybody
+```
+#### Varias linhas de texto com diferentes instruções
+No caso de serem desejadas linhas diferentes para cada cadeia de caracteres, as seguintes instruções podem ser usadas:
+```c
+// Programa para imprimir uma linha de texto simples
+// hi_world_name2.cpp
+#include <iostream> // Permite imprimir dados na tela
+
+int main()// A função main indica o início do programa
+{
+	std::cout << "Hello World, " << std::endl;
+	std::cout << "my name is Gisella. " << std::endl;
+	std::cout << "Hi everybody" << std::endl;
+	return 0;
+} // final da função main
+```
+Gerando o seguente:
+```console
+Hello World, 
+my name is Gisella.
+Hi everybody
+```
+
+#### Varias linhas de texto com só uma instrução
+Como pode ser visto no exemplo anterior, para cada linha de texto foi utilizada uma instrução. No entanto, se muitas linhas forem desejadas, esse formato se tornará tedioso. Para isso você pode usar caracteres de nova linha.
+```c
+// Programa para imprimir uma linha de texto simples
+// hi_world_name3.cpp
+#include <iostream> // Permite imprimir dados na tela
+
+int main()// A função main indica o início do programa
+{
+	std::cout << "Hello World,\nmy name is Gisella.\nHi everybody";
+	return 0;
+} // final da função main
+```
+Gerando a mesma saída do exemplo anterior, mas com apenas uma linha de instruções.
+```console
+Hello World, 
+my name is Gisella.
+Hi everybody
+```
+## Programa básico de suma
 
