@@ -194,3 +194,6 @@ Digite dois numeros inteiros: 50 63
 50 != 63
 50 < 63
 ```
+## Exercícios Resolvidos 
+
+## Exercícios
