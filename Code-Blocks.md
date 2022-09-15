@@ -1,0 +1,1 @@
+**Code::Blocks** é um Ambiente de desenvolvimento integrado ou IDE nas siglas em inglês de Integrated Development Environment. O Code Blocks é orientado principalmente às linguagens C e C++, mas também suporta outras linguagens de programação como Python, Matlab, Pascal, entre outros. 
