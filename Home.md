@@ -1,1 +1,1 @@
-Welcome to the Guia_Cpp wiki!
+Welcome to the Guia C++ wiki!
