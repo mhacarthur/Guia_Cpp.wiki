@@ -14,6 +14,7 @@
 ### Microsoft Windows
 O arquivo padrão para windows é CodeBlocks-20.03-setup.exe, o qual inclui o **Code::Blocks** e seus *plugins* ou complementos. Enquanto o codeblocks-20.03mingw-setup.exe inclui os compiladores de **gcc**, **g++** e **gfortran**. Uma vez descarregado o arquivo codeblocks-20.03mingw-32bit-setup.exe este pode ser executado. O primeiro passo é simplesmente continuar com a benvinda do instalador de **Code::Blocks**, para assim aceitar os termos da licença.
 
+![enter image description here](https://github.com/mhacarthur/Guia_Cpp/blob/main/cpp/Introducao/fig/fig01.png?raw=true)
     
 
 
