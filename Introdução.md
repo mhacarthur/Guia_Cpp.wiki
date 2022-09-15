@@ -260,9 +260,13 @@ Os Códigos dos exercícios resolvidos se encontram no diretório `main/Introduc
  2. Ingresse um numero inteiro e determine se e par o impar.
  
  3. Criar um código com as seguentes indicações:
+
 	 a. Imprimir na tela que o código computa o produto de três inteiros
+
 	 b. Declarar as variáveis `x`, `y` e `z` com o tipo `int`.
+
 	 c. O usuário deve inserir os valores para `x`, `y` e `z`.
+
 	 d. Computar o produto das três variáveis e imprimir o resultado com `O resultado foi: `.
 	 
  4. Resolver a seguente operação combinada, com três códigos diferentes:
