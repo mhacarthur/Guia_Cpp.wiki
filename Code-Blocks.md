@@ -3,7 +3,7 @@
 **Code::Blocks** é gratuito e possui diferentes complementos para agregar diferentes tipos de funcionalidade como por exemplo compilação e depuração de eventos. O **Code::Blocks** pode-se obter desde seu website oficial o qual proporciona diferentes informações.
 
  1. Website: [https://www.codeblocks.org/](https://www.codeblocks.org/)
- 2. -   Manual de Usuário: [https://www.codeblocks.org/user-manual/](https://www.codeblocks.org/user-manual/)
+ 2. Manual de Usuário: [https://www.codeblocks.org/user-manual/](https://www.codeblocks.org/user-manual/)
  3. Descarga de Code Blocks: [https://www.codeblocks.org/downloads/](https://www.codeblocks.org/downloads/)
  4. Wiki: [https://wiki.codeblocks.org/index.php/Main_Page](https://wiki.codeblocks.org/index.php/Main_Page)
  5. Foro: [https://forums.codeblocks.org/](https://forums.codeblocks.org/)
